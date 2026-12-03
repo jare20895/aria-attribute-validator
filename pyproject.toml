@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aria-attribute-validator"
+version = "0.1.0"
+description = "Validate ARIA roles, states, and properties in static HTML against WAI-ARIA 1.2 rules: known roles, attribute names and value types, ID references, and required states."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Justin Are" }]
+requires-python = ">=3.11"
+keywords = ["aria", "accessibility", "html", "wcag", "lint", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.urls]
+Homepage = "https://github.com/jare20895/aria-attribute-validator"
+Issues = "https://github.com/jare20895/aria-attribute-validator/issues"
+
+[project.scripts]
+"aria-attribute-validator" = "aria_attribute_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
