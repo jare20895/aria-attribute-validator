@@ -1,0 +1,12 @@
+examples/page.html:5: unknown-role: role "buton" is not a WAI-ARIA 1.2 role
+examples/page.html:6: abstract-role: role "widget" is abstract and must not be used
+examples/page.html:7: missing-id: aria-labelledby refers to id "missing-label", which is not in this page
+examples/page.html:8: invalid-value: aria-checked must be true, false, or mixed, not "yes"
+examples/page.html:9: missing-required-state: role "checkbox" requires aria-checked
+examples/page.html:10: invalid-value: aria-valuenow must be a number, not "forty"
+examples/page.html:11: invalid-value: aria-level must be a whole number of at least 1, not "0"
+examples/page.html:12: invalid-value: aria-pressed must be true, false, or mixed, not "on"
+examples/page.html:13: missing-id: aria-describedby refers to id "hint2", which is not in this page
+examples/page.html:14: unknown-attribute: "aria-colour" is not a WAI-ARIA 1.2 attribute
+examples/page.html:15: invalid-value: aria-live must be one of assertive, off, polite, not "sometimes"
+11 problems
